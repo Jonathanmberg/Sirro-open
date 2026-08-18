@@ -1,0 +1,14 @@
+{
+  "name": "sirro",
+  "displayName": "Sirro",
+  "version": "0.1.0",
+  "description": "Shared asset library for AI coding agents. Connect Cursor to Sirro and reuse named assets across projects.",
+  "author": {
+    "name": "Sirro",
+    "email": "hello@sirro.dev"
+  },
+  "homepage": "https://www.sirro.dev",
+  "repository": "https://github.com/Jonathanmberg/sirro-cursor",
+  "keywords": ["mcp", "assets", "library"],
+  "logo": "assets/logo.png"
+}
