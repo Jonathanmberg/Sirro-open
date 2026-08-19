@@ -9,6 +9,9 @@
   },
   "homepage": "https://www.sirro.dev",
   "repository": "https://github.com/Jonathanmberg/sirro-cursor",
-  "keywords": ["mcp", "assets", "library"],
+  "license": "MIT",
+  "keywords": ["mcp", "assets", "library", "memory"],
+  "category": "integrations",
+  "tags": ["mcp", "assets", "library"],
   "logo": "assets/logo.png"
 }
