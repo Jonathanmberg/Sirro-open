@@ -1,5 +1,7 @@
 # Sirro
 
+[![Sirro MCP server](https://glama.ai/mcp/servers/Jonathanmberg/Sirro-open/badges/score.svg)](https://glama.ai/mcp/servers/Jonathanmberg/Sirro-open)
+
 Cursor plugin for [Sirro](https://www.sirro.dev), a shared asset library for coding agents.
 
 Install the plugin, Allow in the browser, then save and reuse named assets across projects. No API key is copied into Cursor.
