@@ -1,0 +1,24 @@
+{
+  "name": "sirro",
+  "displayName": "Sirro",
+  "version": "0.2.0",
+  "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
+  "author": {
+    "name": "Sirro",
+    "email": "hello@sirro.dev",
+    "url": "https://sirro.dev"
+  },
+  "homepage": "https://sirro.dev",
+  "repository": "https://github.com/Jonathanmberg/Sirro-open",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "sirro",
+    "agents"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://github.com/Jonathanmberg/Sirro-open#readme",
+  "supportUrl": "https://github.com/Jonathanmberg/Sirro-open/issues",
+  "privacyPolicyUrl": "https://sirro.dev/privacy",
+  "termsOfServiceUrl": "https://sirro.dev/terms"
+}

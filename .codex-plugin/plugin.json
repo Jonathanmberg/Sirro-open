@@ -1,0 +1,42 @@
+{
+  "name": "sirro",
+  "version": "0.2.0",
+  "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
+  "author": {
+    "name": "Sirro",
+    "url": "https://sirro.dev"
+  },
+  "homepage": "https://sirro.dev",
+  "repository": "https://github.com/Jonathanmberg/Sirro-open",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "sirro",
+    "agents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Sirro",
+    "shortDescription": "Nothing should be solved twice",
+    "longDescription": "Sirro is the infrastructure for what agents learn. Solve a task once, save the exact work, and any agent on any project or team starts from there. Your agent looks in Sirro before it builds, pulls saved work exactly as it was saved, checks saved Fixes when a command fails, and saves new work only when you ask or say yes.",
+    "developerName": "Sirro",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://sirro.dev",
+    "supportURL": "https://github.com/Jonathanmberg/Sirro-open/issues",
+    "privacyPolicyURL": "https://sirro.dev/privacy",
+    "termsOfServiceURL": "https://sirro.dev/terms",
+    "defaultPrompt": [
+      "Check Sirro for saved work that fits this task before building it",
+      "Save what we just built to Sirro so the next project starts from it",
+      "This command failed. Check Sirro for a saved Fix"
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

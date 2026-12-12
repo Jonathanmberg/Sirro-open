@@ -1,7 +1,8 @@
 {
   "mcpServers": {
     "sirro": {
-      "url": "https://www.sirro.dev/mcp"
+      "type": "http",
+      "url": "https://sirro.dev/mcp"
     }
   }
 }

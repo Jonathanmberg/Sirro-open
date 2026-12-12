@@ -1,7 +1,7 @@
 {
   "name": "sirro",
   "displayName": "Sirro",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
   "author": {
     "name": "Sirro",
@@ -10,8 +10,16 @@
   "homepage": "https://sirro.dev",
   "repository": "https://github.com/Jonathanmberg/Sirro-open",
   "license": "MIT",
-  "keywords": ["mcp", "sirro", "agents"],
+  "logo": "assets/logo.png",
+  "keywords": [
+    "mcp",
+    "sirro",
+    "agents"
+  ],
   "category": "integrations",
-  "tags": ["mcp", "agents"],
-  "logo": "assets/logo.png"
+  "tags": [
+    "mcp",
+    "agents"
+  ],
+  "mcpServers": "./mcp.json"
 }
