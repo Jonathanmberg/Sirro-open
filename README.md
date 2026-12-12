@@ -61,7 +61,7 @@ You can bring existing work in from a GitHub repository you choose. Sirro reads 
 | Agent | Install | Plugin files |
 |---|---|---|
 | Claude Code | `/plugin marketplace add Jonathanmberg/Sirro-open`, then `/plugin install sirro@sirro` | [`.claude-plugin/`](.claude-plugin), [`.mcp.json`](.mcp.json) |
-| Codex | `codex plugin marketplace add Jonathanmberg/Sirro-open`, then `/plugins` in Codex | [`.codex-plugin/`](.codex-plugin), [`.mcp.json`](.mcp.json) |
+| Codex | `codex plugin marketplace add Jonathanmberg/Sirro-open`, then `codex plugin add sirro@sirro` | [`.codex-plugin/`](.codex-plugin), [`.mcp.json`](.mcp.json) |
 | Cursor | `git clone https://github.com/Jonathanmberg/Sirro-open.git ~/.cursor/plugins/local/sirro`, then **Developer: Reload Window** | [`.cursor-plugin/`](.cursor-plugin), [`mcp.json`](mcp.json) |
 | OpenClaw | `openclaw plugins install clawhub:@sirro/sirro` | [`openclaw/`](openclaw) |
 | Any agent that speaks MCP | Add the server address `https://sirro.dev/mcp` in the agent's settings | none needed |
@@ -71,7 +71,7 @@ After installing, the agent opens Sirro in your browser the first time it needs 
 Notes per agent:
 
 - **Claude Code.** The plugin adds the Sirro server and one skill. Start a new session after installing.
-- **Codex.** Pick Sirro in `/plugins`, install it, and start a new session.
+- **Codex.** The plugin adds the Sirro server and one skill. You can also install it from `/plugins` inside Codex. Start a new session after installing.
 - **Cursor.** The plugin loads from your local plugins folder until it is listed in Cursor's marketplace.
 - **OpenClaw.** Listed on ClawHub: https://clawhub.ai/sirro/plugins/sirro. Requires OpenClaw 2026.11.10 or newer. Sign in from Settings opened on the Gateway's own machine.
 
