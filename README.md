@@ -1,63 +1,46 @@
-# Sirro
+# Sirro plugins
 
 [![Sirro MCP server](https://glama.ai/mcp/servers/Jonathanmberg/Sirro-open/badges/score.svg)](https://glama.ai/mcp/servers/Jonathanmberg/Sirro-open)
 
-Cursor plugin for [Sirro](https://www.sirro.dev), a shared asset library for coding agents.
+[Sirro](https://sirro.dev) is the infrastructure for what agents learn. Solve a task once, save the exact work, and any agent on any project or team starts from there.
 
-Install the plugin, Allow in the browser, then save and reuse named assets across projects. No API key is copied into Cursor.
+This repo holds Sirro's plugins. Each one connects an agent to Sirro's hosted MCP server at `https://sirro.dev/mcp`. You sign in in the browser, and there is no API key to copy.
 
-## Install
-
-1. Open **Cursor Settings → Plugins**.
-2. Search for **Sirro**.
-3. Click **Install**. Cursor connects to `https://www.sirro.dev/mcp` and opens Sirro so you can Allow.
-
-Until this plugin is listed, load it locally:
+## OpenClaw
 
 ```bash
-git clone https://github.com/Jonathanmberg/sirro-cursor.git
-ln -s "$(pwd)/sirro-cursor" ~/.cursor/plugins/local/sirro
+openclaw plugins install clawhub:@sirro/sirro
 ```
 
-Then run **Developer: Reload Window**. Remove any user-added Sirro MCP URL so Cursor uses this plugin instead of a generic MCP server.
+Listed on ClawHub: https://clawhub.ai/sirro/plugins/sirro. The source is in [`openclaw/`](openclaw).
 
-## What it does
+## Cursor
 
-The plugin starts Sirro's hosted MCP server. After you Allow, Cursor can:
-
-- Save code or a link as a named asset
-- Fetch an asset by name
-- List assets, kits, and recipes
-- Open the Sirro dashboard
-
-Workspace choice happens on Allow. Disconnect from the Sirro dashboard.
-
-## Auth and data
-
-- Transport: Streamable HTTP at `https://www.sirro.dev/mcp`
-- Auth: Sirro OAuth (PKCE). Tokens stay in Cursor. This repo has no secrets and no `${VAR}` placeholders.
-- Data: named assets you save into your Sirro workspace. Sirro does not receive your GitHub token or repo credentials through this plugin.
-
-Existing `npx @sirro/mcp` installs that use a member API key are a separate door. This plugin does not use that path.
-
-## Test the server
-
-Unauthenticated calls to `/mcp` return `401` with OAuth discovery:
+The Cursor plugin is the root of this repo (`.cursor-plugin/` and `mcp.json`). To load it:
 
 ```bash
-curl -sI https://www.sirro.dev/mcp
-curl -s https://www.sirro.dev/.well-known/oauth-authorization-server
+git clone https://github.com/Jonathanmberg/Sirro-open.git
+ln -s "$(pwd)/Sirro-open" ~/.cursor/plugins/local/sirro
 ```
 
-## Docs
+Then run **Developer: Reload Window** in Cursor and Allow in the browser.
 
-- Product: https://www.sirro.dev
-- Dashboard: https://www.sirro.dev/login
-- Privacy: https://www.sirro.dev/privacy
-- Terms: https://www.sirro.dev/terms
+## Other agents
 
-Logo is the Sirro mark on a white 1:1 plate.
+Claude Code, Codex and any other agent that speaks MCP connect from https://sirro.dev.
+
+## Sign-in and data
+
+- Transport: Streamable HTTP at `https://sirro.dev/mcp`.
+- Sign-in: OAuth with PKCE. The token stays with your agent. This repo holds no secrets.
+- Data: what you save goes to your own Sirro workspace. Sirro does not receive your GitHub token or repo credentials through these plugins.
+
+## Links
+
+- Sirro: https://sirro.dev
+- Privacy: https://sirro.dev/privacy
+- Terms: https://sirro.dev/terms
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).

@@ -2,16 +2,16 @@
   "name": "sirro",
   "displayName": "Sirro",
   "version": "0.1.0",
-  "description": "Shared asset library for AI coding agents. Connect Cursor to Sirro and reuse named assets across projects.",
+  "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
   "author": {
     "name": "Sirro",
     "email": "hello@sirro.dev"
   },
-  "homepage": "https://www.sirro.dev",
-  "repository": "https://github.com/Jonathanmberg/sirro-cursor",
+  "homepage": "https://sirro.dev",
+  "repository": "https://github.com/Jonathanmberg/Sirro-open",
   "license": "MIT",
-  "keywords": ["mcp", "assets", "library", "memory"],
+  "keywords": ["mcp", "sirro", "agents"],
   "category": "integrations",
-  "tags": ["mcp", "assets", "library"],
+  "tags": ["mcp", "agents"],
   "logo": "assets/logo.png"
 }
