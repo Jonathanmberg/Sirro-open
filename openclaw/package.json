@@ -1,0 +1,61 @@
+{
+  "name": "@sirro/sirro",
+  "version": "0.1.0",
+  "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
+  "author": {
+    "name": "Sirro",
+    "url": "https://sirro.dev"
+  },
+  "type": "module",
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.11.10"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "hostTargets": [
+      "openclaw"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.11.10",
+      "minGatewayVersion": "2026.11.10"
+    },
+    "install": {
+      "clawhubSpec": "clawhub:@sirro/sirro",
+      "defaultChoice": "clawhub",
+      "minHostVersion": ">=2026.11.10"
+    },
+    "release": {
+      "publishToClawHub": true
+    },
+    "build": {
+      "openclawVersion": "2026.11.10",
+      "pluginSdkVersion": "2026.11.10"
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jonathanmberg/Sirro-open.git",
+    "directory": "openclaw"
+  },
+  "homepage": "https://sirro.dev",
+  "keywords": [
+    "openclaw",
+    "sirro",
+    "mcp"
+  ]
+}
