@@ -1,0 +1,15 @@
+{
+  "name": "sirro",
+  "description": "Sirro's plugin: connects your agent to Sirro, the infrastructure for what agents learn.",
+  "owner": {
+    "name": "Sirro",
+    "email": "hello@sirro.dev"
+  },
+  "plugins": [
+    {
+      "name": "sirro",
+      "source": "./",
+      "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there."
+    }
+  ]
+}
