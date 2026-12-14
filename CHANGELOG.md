@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- New tagline in every plugin and the README: "Shared intelligence for agents."
+
 ## 0.2.0
 
 - Claude Code plugin (`.claude-plugin/`) and Codex plugin (`.codex-plugin/`), next to the Cursor plugin.
