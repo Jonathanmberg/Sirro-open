@@ -16,7 +16,7 @@ A running Gateway loads the plugin as soon as it is installed; otherwise it load
 
 The plugin declares one MCP server, `sirro`, at `https://sirro.dev/mcp` with OAuth. OpenClaw owns the sign-in and keeps the credential on the Gateway. The plugin never sees a token.
 
-Open Sirro under Plugins in OpenClaw's Settings and select Sign in under Accounts. Do this from Settings opened on the Gateway's own machine: Sirro returns a sign-in only to the machine that started it.
+Open Sirro under Plugins in OpenClaw's Settings and select Sign in under Accounts. This works whether the Gateway runs on your own machine or on a server with its own https address. When it runs on a server, the Allow page names that server, so you can check the key goes to your Gateway.
 
 New to Sirro? The sign-in page creates your account with a code sent to your email.
 

@@ -2,7 +2,7 @@
   "id": "sirro",
   "name": "Sirro",
   "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "categories": [
     "infrastructure"
   ],

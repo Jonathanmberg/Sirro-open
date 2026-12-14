@@ -73,7 +73,7 @@ Notes per agent:
 - **Claude Code.** The plugin adds the Sirro server and one skill. Start a new session after installing.
 - **Codex.** The plugin adds the Sirro server and one skill. You can also install it from `/plugins` inside Codex. Start a new session after installing.
 - **Cursor.** The plugin loads from your local plugins folder until it is listed in Cursor's marketplace.
-- **OpenClaw.** Listed on ClawHub: https://clawhub.ai/sirro/plugins/sirro. Requires OpenClaw 2026.11.10 or newer. Sign in from Settings opened on the Gateway's own machine.
+- **OpenClaw.** Listed on ClawHub: https://clawhub.ai/sirro/plugins/sirro. Requires OpenClaw 2026.11.10 or newer. Sign in from Settings, with the Gateway on your machine or on a server over https.
 
 If you already added Sirro to an agent by hand, remove that entry first so the agent has one Sirro connection.
 
