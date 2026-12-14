@@ -1,8 +1,8 @@
 {
   "name": "sirro",
   "displayName": "Sirro",
-  "version": "0.2.0",
-  "description": "The infrastructure for what agents learn. Solve a task once and every agent starts from there.",
+  "version": "0.2.1",
+  "description": "Shared intelligence for agents. Solve a task once and every agent starts from there.",
   "author": {
     "name": "Sirro",
     "email": "hello@sirro.dev",
