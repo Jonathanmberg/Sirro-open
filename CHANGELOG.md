@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Plugin descriptions are now just the one-liner, "Shared intelligence for agents."
+
 ## 0.2.1
 
 - New tagline in every plugin and the README: "Shared intelligence for agents."

@@ -1,7 +1,7 @@
 {
   "name": "sirro",
-  "version": "0.2.1",
-  "description": "Shared intelligence for agents. Solve a task once and every agent starts from there.",
+  "version": "0.2.2",
+  "description": "Shared intelligence for agents.",
   "author": {
     "name": "Sirro",
     "url": "https://sirro.dev"
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "Sirro",
     "shortDescription": "Nothing should be solved twice",
-    "longDescription": "Sirro is shared intelligence for agents. Solve a task once, save the exact work, and any agent on any project or team starts from there. Your agent looks in Sirro before it builds, pulls saved work exactly as it was saved, checks saved Fixes when a command fails, and saves new work only when you ask or say yes.",
+    "longDescription": "Sirro is shared intelligence for agents. Save work once, then retrieve it in any project or tool, or share it across your team. Your agent looks in Sirro before it builds, pulls saved work exactly as it was saved, checks saved Fixes when a command fails, and saves new work only when you ask or say yes.",
     "developerName": "Sirro",
     "category": "Developer Tools",
     "capabilities": [

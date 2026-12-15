@@ -2,7 +2,7 @@
 
 [![Sirro MCP server](https://glama.ai/mcp/servers/Jonathanmberg/Sirro-open/badges/score.svg)](https://glama.ai/mcp/servers/Jonathanmberg/Sirro-open)
 
-[Sirro](https://sirro.dev) is shared intelligence for agents. Solve a task once, save the exact work, and any agent on any project or team starts from there.
+[Sirro](https://sirro.dev) is shared intelligence for agents. Save work once, then retrieve it in any project or tool, or share it across your team.
 
 This repo is the home of Sirro's plugins. Every plugin connects its agent to the same hosted server at `https://sirro.dev/mcp`, so work saved from one agent is there for all the others. You sign in in the browser. There is no API key to copy and nothing to run on your machine.
 
