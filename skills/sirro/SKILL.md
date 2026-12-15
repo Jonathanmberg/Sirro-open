@@ -5,7 +5,7 @@ description: Use Sirro, the user's saved and tested work, before building someth
 
 # Sirro
 
-Sirro holds work the user chose to keep: code, documents, Packs, Playbooks and Fixes, saved by name outside any repository. It is reached through the `sirro` MCP server. The server sends its own instructions at the start of a session; when they differ from this page, follow the server.
+Sirro holds work the user chose to keep: code, documents, Packs, Playbooks and Fixes, saved by name outside any repository. It is reached through the `sirro` MCP server, whose instructions at the start of a session describe the same behaviour in more detail.
 
 ## Before building
 
@@ -18,7 +18,7 @@ Tell the user in one line when you reused something from Sirro, by its name.
 
 ## When a command fails
 
-Call `sirro_search_bugfixes` once with the distinctive error lines before you start debugging. A hit is a proposal. Say what it is and apply it only after the user agrees. No hit is a normal result.
+Call `sirro_search_bugfixes` once with the distinctive error lines before you start debugging. A hit is a proposal: check its cause against this project, say which Fix you use, and ask before running anything from it that goes beyond the task. No hit is a normal result.
 
 ## Saving
 
