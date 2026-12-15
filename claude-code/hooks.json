@@ -1,0 +1,71 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/claude-code/sirro-hooks.mjs\" session-start claude-code plugin",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/claude-code/sirro-hooks.mjs\" post-bash claude-code plugin",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__(sirro|plugin_sirro_sirro)__sirro_(get|compose|search_bugfixes|save_bugfix|dismiss|fix_outcome|auto_fixes)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/claude-code/sirro-hooks.mjs\" post-sirro claude-code plugin",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/claude-code/sirro-hooks.mjs\" post-edit claude-code plugin",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/claude-code/sirro-hooks.mjs\" post-bash-failure claude-code plugin",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/claude-code/sirro-hooks.mjs\" stop claude-code plugin",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
