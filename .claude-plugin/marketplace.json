@@ -9,7 +9,7 @@
     {
       "name": "sirro",
       "source": "./",
-      "description": "Shared intelligence for agents. Solve a task once and every agent starts from there."
+      "description": "Shared intelligence for agents."
     }
   ]
 }
